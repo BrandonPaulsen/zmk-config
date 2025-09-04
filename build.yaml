@@ -23,3 +23,5 @@ include:
     shield: sofle_left
   - board: mikoto@5.20
     shield: sofle_right
+  - board: mikoto@5.20
+    shield: settings_reset
